@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Lower bounds only. After you confirm it runs, pin exact versions with: pip freeze
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+jupyterlab>=4.2

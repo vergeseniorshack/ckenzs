@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# The notebook uses only the Python standard library. This installs JupyterLab to run it.
+# Lower bound only. After you confirm it runs, pin exact versions with: pip freeze
+jupyterlab>=4.2
